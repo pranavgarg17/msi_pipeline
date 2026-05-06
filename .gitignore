@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and models (large files)
+data/
+gcs_mount/
+*.log
+*.json
+!manifest.json
+!mil_params.json
+
+# Environment
+.env
+venv/
+env/
+slideflow_env1/
+.conda/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+slideflow[gpu]
+slideflow-gpl
+cucim
+torch
+torchvision
+timm
+fastai
+ipython
+pandas
+numpy
+scikit-learn
+matplotlib
+gcsfs
+tqdm
